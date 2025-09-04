@@ -1,0 +1,2 @@
+# galang
+jangan mudah menyerah
